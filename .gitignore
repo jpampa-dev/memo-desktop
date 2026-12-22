@@ -1,0 +1,13 @@
+node_modules/
+/.next/
+/.amplify/
+/out/
+*.tsbuildinfo
+next-env.d.ts
+.env*
+.DS_Store
+/test-results/
+/playwright-report/
+# local tooling and mockups that belong to another project
+/.atl/
+/design/referencias/

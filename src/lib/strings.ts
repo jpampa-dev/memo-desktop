@@ -1,0 +1,51 @@
+export type Language = "es" | "en";
+
+const es = {
+  speech: "es-PE",
+  tagline: "Tu memoria, lista para usar.",
+  stage: "Primera versión: por ahora solo te escucha. Pronto te traerá lo que necesitas.",
+  hintKey: ["Mantén", "espacio", "para hablar"],
+  hintTouch: "Mantén presionado a Memo y háblale",
+  memo: "Memo. Mantén presionado para hablarle",
+  listening: "Te escucho…",
+  heard: "¡Te oí!",
+  consent: "Tu navegador puede enviar tu voz a su proveedor. ¿Seguimos?",
+  consentYes: "Sí, escúchame",
+  consentNo: "Mejor escribo",
+  readyKey: "Listo. Mantén espacio y háblame.",
+  readyTouch: "Listo. Mantenme presionado y háblame.",
+  nothing: "No te oí. Mantén presionado mientras hablas.",
+  denied: "No tengo permiso para oírte. Puedes escribirme.",
+  failed: "No pude escucharte. Prueba otra vez o escríbeme.",
+  unsupported: "Este navegador no convierte voz en texto. Escríbeme.",
+  write: "Escribir",
+  placeholder: "¿Qué necesitas?",
+  send: "Pedir",
+  close: "Cerrar",
+};
+
+const en: typeof es = {
+  speech: "en-US",
+  tagline: "Your memory, ready to use.",
+  stage: "First version: for now it only listens. Soon it will bring you what you need.",
+  hintKey: ["Hold", "space", "to talk"],
+  hintTouch: "Press and hold Memo to talk",
+  memo: "Memo. Press and hold to talk",
+  listening: "I'm listening…",
+  heard: "I heard you!",
+  consent: "Your browser may send your voice to its provider. Go ahead?",
+  consentYes: "Yes, listen to me",
+  consentNo: "I'd rather type",
+  readyKey: "Ready. Hold space and talk to me.",
+  readyTouch: "Ready. Press and hold me and talk.",
+  nothing: "I didn't hear you. Keep holding while you talk.",
+  denied: "I'm not allowed to hear you. You can type instead.",
+  failed: "I couldn't listen. Try again or type to me.",
+  unsupported: "This browser can't turn speech into text. Type to me.",
+  write: "Type",
+  placeholder: "What do you need?",
+  send: "Ask",
+  close: "Close",
+};
+
+export const STRINGS = { es, en };

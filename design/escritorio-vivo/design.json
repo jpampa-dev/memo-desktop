@@ -1,0 +1,34 @@
+{
+  "title": "Escritorio vivo",
+  "brief": "Una criatura que no abre programas: hace aparecer lo que necesitas con lo que ya sabe de ti. Escena: «Me voy a Cusco», con una hoja que calcula y se descarga en Excel",
+  "artboards": [
+    {
+      "file": "01-cusco.html",
+      "title": "Me voy a Cusco",
+      "tradeoff": "Muestra la escena completa con sonidos y una hoja real; el resto de peticiones no responde",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "file": "02-memo-luz.html",
+      "title": "Memo de luz",
+      "tradeoff": "Más viva y minimalista; menos tierna y táctil que el peluche",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "file": "03-memo-voz.html",
+      "title": "Memo escucha",
+      "tradeoff": "Actúa mientras hablas y se deja corregir; depende del reconocimiento de voz del navegador",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "file": "04-escritorio.html",
+      "title": "Escritorio con aplicaciones",
+      "tradeoff": "Se siente un lugar completo y se puede explorar sin pedir nada; más piezas que terminar",
+      "width": 1440,
+      "height": 900
+    }
+  ]
+}
